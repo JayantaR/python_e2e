@@ -1,0 +1,9 @@
+items=[1,2,3]
+print(items)
+print(items[0])
+print(items[-1])
+print(items[-2])
+items.append(4)
+print(items)
+items.extend([5,6])
+print(items)
